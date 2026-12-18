@@ -1,0 +1,61 @@
+body {
+  background-color: #f7f7f4;
+  color: #1f2a24;
+}
+
+.site-header {
+  background-color: #2f4a3a;
+  color: #ffffff;
+}
+
+.card {
+  border: 1px solid #d9e3da;
+}
+
+.owner-reply {
+  background-color: #eef2ee;
+  border-radius: 6px;
+  padding: 8px 12px;
+  margin-top: 12px;
+  margin-bottom: 0;
+}
+
+.review-form-card {
+  background-color: #ffffff;
+}
+
+.btn-jg {
+  background-color: #2f4a3a;
+  border-color: #2f4a3a;
+  color: #ffffff;
+}
+
+.btn-jg:hover,
+.btn-jg:focus {
+  background-color: #23382c;
+  border-color: #23382c;
+  color: #ffffff;
+}
+
+.btn-jg:disabled {
+  background-color: #7d8f83;
+  border-color: #7d8f83;
+  color: #ffffff;
+}
+
+.owner-link {
+  display: inline-block;
+  margin-top: 8px;
+  color: #eef2ee;
+  font-size: 0.9rem;
+}
+
+.status-approved {
+  color: #2f4a3a;
+  font-weight: 600;
+}
+
+.status-waiting {
+  color: #b5483a;
+  font-weight: 600;
+}
